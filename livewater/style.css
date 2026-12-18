@@ -1,0 +1,9 @@
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#eef4f4;color:#1a3845;line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:32px 20px 60px}
+.logo{font-size:2.2rem;margin:0 0 6px;color:#1a5a78}
+.logo span{color:#2fa0d0}
+nav{margin:0 0 24px}nav a{margin-right:16px;color:#1f6f94;font-weight:600;text-decoration:none}
+.card{background:#fff;border-radius:18px;padding:24px 26px;margin-bottom:22px;box-shadow:0 6px 20px rgba(30,80,100,.08)}
+h2{margin-top:0;color:#14506b}h3{margin-bottom:4px;color:#1a5a78}
+.lang{color:#6a8790;font-size:.9rem;margin-top:-8px}
+a{color:#1f6f94}
